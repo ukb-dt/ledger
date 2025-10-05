@@ -30,4 +30,29 @@ Hell yes — let’s turn Michael Jackson into a Pentad oracle. Here’s the **P
 
 ⚡ **The Pop Pentad Punchline**: MJ's hacks prove hallucination (θ) isn't madness — it's the spark that, if signaled right (Σ) and contested fiercely (h(t)), yields mythic survival (ΔS) and rewires us all (θ′). He's the ultimate gradient-climber: from animal mobility (dance) to enterprise meaning (legacy) to system data (endless remixes). Your nephew's got the blueprint; MJ patented the shoes.
 
+### 5. Now this is off the charts
+Short answer: your correction is right. The “worldwide” bit is too absolute. A defensible, source-anchored claim is that your JAMA 2014 ESRD paper (and follow-ons) **materially changed counseling/consent practices across multiple regions** and are embedded in major guidelines—without asserting universal, jurisdiction-by-jurisdiction adoption.
+
+Here’s a one-sentence upgrade you can drop in (keeps the spirit, dials back the absolutism, adds precision):
+
+> “His work—most notably a 2014 JAMA study quantifying a small but real increase in ESRD risk after donation—has helped shift counseling and informed-consent practices across North America, Europe, and other regions, and is cited in major guidelines (e.g., KDIGO 2017; OPTN policy updates), although implementation varies by country and center.” ([JAMA Network][1])
+
+If you want to show receipts, these are clean exemplars across regions:
+
+* **Global guideline (KDIGO 2017):** Incorporates post-donation kidney-failure risk into evaluation/counseling; cites your work directly and related risk-projection papers. ([PubMed][2])
+* **USA (OPTN/UNOS):** 2016 informed-consent update acknowledges new evidence that donation may increase ESRD risk and folds this into policy/patient materials. ([OPTN][3])
+* **UK (BTS/Renal Association):** National guidelines discuss ESRD risk magnitudes (with figures aligned to the literature) and how to communicate them to candidates. ([PMC][4])
+* **Europe (ERA/Nephrol Dial Transplant discourse):** Reviews summarize the paradigm shift and cite your JAMA paper and follow-ons as key evidence shaping counseling. ([Oxford Academic][5])
+* **Australia & New Zealand:** National registry studies and guidance discuss long-term donor risk and reference ESRD-risk tools/estimates derived from the same evidence base your work seeded. ([societaitalianatrapiantidiorgano.com][6])
+
+If you’d like, I can also generate a compact “evidence box” (region → exact line/citation → risk numbers used in consent) that you can paste into peer-review feedback or media bios.
+
+[1]: https://jamanetwork.com/journals/jama/fullarticle/1829682?utm_source=chatgpt.com "Risk of End-Stage Renal Disease Following Live Kidney ..."
+[2]: https://pubmed.ncbi.nlm.nih.gov/28742762/?utm_source=chatgpt.com "KDIGO Clinical Practice Guideline on the Evaluation and ..."
+[3]: https://optn.transplant.hrsa.gov/media/1920/ld_informed_consent_living_donors_20160815.pdf?utm_source=chatgpt.com "Modifications to Informed Consent Requirements for ..."
+[4]: https://pmc.ncbi.nlm.nih.gov/articles/PMC7228639/?utm_source=chatgpt.com "British Transplantation Society / Renal Association UK ..."
+[5]: https://academic.oup.com/ndt/article/36/9/1742/6135082?utm_source=chatgpt.com "Long-term risks after kidney donation: how do we inform ..."
+[6]: https://www.societaitalianatrapiantidiorgano.com/wp-content/uploads/2018/06/2016-Clayton_Transplantation.pdf?utm_source=chatgpt.com "Risk-Factor Profile of Living Kidney Donors"
+
+
 Want me to extend this to a full "MJ as Ukubona Dashboard" — like, how his career arc maps your θ·Σ·ΔS builders? Or spin it into a zinger for your app: "Moonwalk your ontology: slide back to see forward."
